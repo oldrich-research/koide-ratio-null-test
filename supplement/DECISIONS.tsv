@@ -1,0 +1,21 @@
+when_UTC	source_of_the_time	choice	what_had_been_seen	effect
+2026-05-20 16:26 to 16:27	file time, run log	interval 0.6 to 0.73, seed 20260520, 256 targets, tau mass 1776.86; a separate list built for the Koide ratio, first to cost 8, then to cost 18	nothing (cost 8: 0 of 256)	cost 18, finished 22:13: 2, 5, 6 of 256 at budgets 10, 16, 22; not used in the paper
+2026-05-20 16:44 to 17:07	file times	Grammar A, built earlier for another question, is used for the Koide ratio; Q typed in by hand as 0.6666612	the trial to cost 8	2, 5, 7 of 256 at budgets 10, 16, 22
+2026-05-20, no clock time	date inside our notes on the wider search; the file was last changed later	rule for all constants: relative error below 1e-5 and fewer than 5 per cent of the targets matched	7 of 256 for the Koide ratio is among the trials by which constants were classified; the notes do not say whether the rule or the trials came first	the rule used later for the Koide ratio
+2026-05-20 to 2026-05-22	completion times of the runs	the same list is run on 40 other constants, 256 targets each	7 of 256 for the Koide ratio	see other-constants.tsv
+2026-05-21 11:05	file time	1024 instead of 256 targets, same seed, typed value	7 of 256	8, 33, 40 of 1024
+2026-05-21 11:19	run log	Q computed from the masses, tau mass 1776.86	40 of 1024	10, 36, 45 of 1024
+2026-05-21, before 12:34	named in the record of 12:34; the file of that run was overwritten in June	wide interval 0.3 to 0.95	40, 45 of 1024	48 of 1024, reported beside the result for the older mass; replayed, the older mass gives 52 and the typed value 48; the input of that run cannot be established
+2026-05-21 12:34:38	time inside the record	the rule (1e-5, 5 per cent, budget 22) is written down for the Koide ratio, with 5 per cent or more, for a second seed, a second list or a corrected test, as a reason to reopen or downgrade the result	45 and 48 of 1024	both counts below 5 per cent (51.2 of 1024)
+2026-05-21 12:40	file time	rough simulation of three further seeds from 391 values	45 and 48 near the limit	35, 35, 29 of 1024; not used
+2026-05-21 15:01	time inside the record	a completed second list is demanded before any statement on robustness	as above	
+2026-05-21 15:13	time inside the record	a checkpoint of Grammar B through cost 16 is tried with the first seed	as above	9, 36 of 1024 at budgets 10, 16
+2026-05-21 15:22 to 15:24	file time, record	second seed 20260521 for Grammar A	as above	9, 34, 39 of 1024
+2026-05-21 15:36	time inside the record	the checkpoint of Grammar B through cost 16 is used at budget 22 with the second seed; the generator goes on and reaches cost 17 the same day	36 with the first seed, 39 with Grammar A	36 of 1024
+2026-05-21 16:08	time inside the record	the demand for a completed second list is given up in favor of a weaker wording	39 and 36 of 1024	
+2026-05-23 09:58	file time	Grammar B is completed to cost 20; its log(7) is entered wrongly	all of the above	the list behind the 9 of 1024 of June
+2026-05-26	date inside the record	exercise with symmetric polynomials; it notes that Q = 2/3 at a tau mass of 1776.969	45, 48, 39, 36 of 1024	not used as evidence
+2026-06-03 07:26 to 07:31	file times	tau mass 1776.93 instead of 1776.86, same Grammar A, intervals and seeds; Grammar B now through cost 20	45, 48, 39, 36 of 1024, and that a larger tau mass moves Q towards 2/3	24, 17, 8, 9 of 1024
+2026-10-07	run logs	budget 15 is added because the rebuild to cost 16 had been interrupted; it was then finished	all counts of June	18, 8, 13 of 1024 at budget 15
+2026-10-07	run logs	the three mass ratios are removed, by deletion and by a new enumeration through cost 16, at the suggestion of a reader	all counts of June	no count changes; a new enumeration to budget 22 was not run
+2026-12-29	this version	exact shares; evaluation of every formula between 0.1 and 1.1 with 60 digits; second look at the 40 other constants	all of the above	1.65 and 1.75 per cent; one wrong constant in Grammar B; the kept expressions still give the same counts

@@ -1,19 +1,22 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite the Zenodo record below."
-title: "Koide-Q as a Bounded-Grammar Attractor Under 1024-Sham Null Panels"
+title: "The Koide ratio in a bounded search of simple formulas: a test with 1,024 random comparison values"
 type: dataset
 authors:
   - family-names: "Dvořák"
     given-names: "Oldřich"
     affiliation: "Independent researcher"
     orcid: "https://orcid.org/0009-0009-7912-296X"
-abstract: "How often is a random target number met by a formula as simple as 2/3, the value of the Koide ratio of the electron, muon and tau masses? In the primary test 24 of 1,024 random targets (2.34 per cent) were met as closely. This is not a derivation of the masses. Version 2 (7 October 2026) carries a correction and the recovered original outputs."
+abstract: "How often is a random number matched as closely by some formula of a bounded list as the Koide ratio of the electron, muon and tau masses is by 2/3? For 24 of 1,024 numbers (2.34 per cent) in a list of 3,234,940 formulas; with the older tau mass for 45. The result describes the list and the measured value. It is no mechanism for the masses and no probability that the relation is an accident."
 keywords:
   - "Koide relation"
   - "charged-lepton masses"
-  - "null test"
+  - "tau mass"
   - "numerical coincidence"
-date-released: "2026-10-07"
-doi: "10.5281/zenodo.23201801"
+  - "bounded expression search"
+  - "null test"
+version: "3"
+date-released: "2027-01-02"
+doi: "10.5281/zenodo.25834710"
 license: "CC-BY-4.0"
-url: "https://doi.org/10.5281/zenodo.23201801"
+url: "https://doi.org/10.5281/zenodo.25834710"

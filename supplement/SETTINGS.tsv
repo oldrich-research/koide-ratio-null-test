@@ -1,0 +1,10 @@
+panel	list	tau_mass_MeV	Q_used	budgets	interval	targets	seed	tables
+primary	Grammar A, cost 21	1776.93	0.6666644634145	10 16 22	0.6-0.73	1024	20260520	results/primary-*
+wide	Grammar A, cost 21	1776.93	0.6666644634145	10 16 22	0.3-0.95	1024	20260520	results/wide-*
+second seed	Grammar A, cost 21	1776.93	0.6666644634145	10 16 22	0.6-0.73	1024	20260521	results/second-seed-*
+list B	Grammar B, cost 20	1776.93	0.6666644634145	22	0.6-0.73	1024	20260521	results/list-B-*
+rebuilt, three lists, three panels	Grammar A, cost 16	1776.93	0.6666644634145001	10 15 16	as above	1024	as above	rebuilt/*
+earlier: own list	separate list for the Koide ratio, cost 18	1776.86	0.6666605114773855	10 16 22	0.6-0.73	256	20260520	results-earlier/2026-05-20-own-list-*
+earlier: typed value	Grammar A, cost 21	typed in by hand	0.6666612	10 16 22	0.6-0.73	256	20260520	results-earlier/2026-05-20-typed-value-*
+earlier: typed value	Grammar A, cost 21	typed in by hand	0.6666612	10 16 22	0.6-0.73	1024	20260520	results-earlier/2026-05-21-typed-value-*
+earlier: checkpoint of Grammar B	Grammar B, cost 16	1776.86	0.6666605114773855	10 16	0.6-0.73	1024	20260520	results-earlier/2026-05-21-list-B-*

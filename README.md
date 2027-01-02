@@ -1,49 +1,49 @@
-# How special is the Koide ratio of the electron, muon and tau masses?
+# How often is a random number matched as closely as the Koide ratio?
 
-The three masses give a ratio close to 2/3. In a fixed search through simple formulas, 24 of 1,024 random targets (2.34 per cent) were met as closely as this ratio is by 2/3, so the match is unusual within that search, and it explains nothing about the masses.
+The masses of the electron, muon and tau give a ratio within 3.3 millionths of 2/3. In a fixed list of 3,234,940 formulas, some formula comes as close to 24 of 1,024 random numbers (2.34 per cent). This describes the list and the measured value; it explains nothing about the masses and is no probability that the relation is an accident.
 
-**Koide-Q as a Bounded-Grammar Attractor Under 1024-Sham Null Panels**
-Oldřich Dvořák. First version 5 June 2026, version 2 with a correction 7 October 2026. Preprint, not peer-reviewed.
-Current record: [doi:10.5281/zenodo.23201801](https://doi.org/10.5281/zenodo.23201801). First version: [doi:10.5281/zenodo.20558711](https://doi.org/10.5281/zenodo.20558711)
-
-## Correction of October 2026
-
-The note says that its numbers can be reproduced from an archived supplement. That archive had never been deposited and is lost. The original run outputs were recovered from a backup on 7 October 2026; recounting them gives every count that the note reports. They are public in version 2 of the record, together with a rebuilt part of the search and a test the note had left open. Details: `correction-2026-10.pdf` in the [Zenodo record](https://doi.org/10.5281/zenodo.23201801).
+**The Koide ratio in a bounded search of simple formulas: a test with 1,024 random comparison values**
+Oldřich Dvořák. Version 3, December 2026. Preprint, not peer-reviewed. [doi:10.5281/zenodo.25834710](https://doi.org/10.5281/zenodo.25834710) · all versions: [doi:10.5281/zenodo.20558710](https://doi.org/10.5281/zenodo.20558710)
 
 ## The numbers
 
-| random targets met at least as closely (budget 22) | of 1,024 |
-|---|---|
-| primary panel, targets in [0.6, 0.73] | 24 |
-| the same with a second seed | 8 |
-| wide panel, targets in [0.3, 0.95] | 17 |
-| second list of formulas, without mass ratios among its building blocks | 9 |
+| random numbers matched at least as closely | of 1,024 | with the older tau mass of 1776.86 MeV |
+|---|---|---|
+| numbers from [0.6, 0.73] | 24 | 45 |
+| numbers from [0.3, 0.95] | 17 | 52 |
+| [0.6, 0.73] with a second seed | 8 | 39 |
+| a second, largely overlapping list | 9 | 41 |
 
-## What this does not show
+Computed without random draws, 1.65 per cent of the narrow and 1.75 per cent of the wide interval are matched.
 
-- It is no mechanism for the masses and no proof that 2/3 is unique. It holds for the declared list of formulas only.
-- The list contains three mass ratios as building blocks. Deleting every formula that uses one changes no reported count.
-- The largest part of the search (budget 22) has not been run again.
+## What version 3 corrects
+
+- The counts depend on the tau mass; both masses are now shown side by side. 52 of 1,024 misses our working limit of 5 per cent.
+- We no longer call that limit predeclared: we cannot document it before our first panel. It was on record before the second seed and before the June change of the tau mass.
+- The same list was also run on 40 other constants.
+- A match by any formula of the list counts; it need not be as simple as 2/3. The old title said "attractor"; the test does not show that.
+- The history of the second list and the first formula of the tables were wrong.
 
 ## Files
 
 | path | content |
 |---|---|
-| `paper.md` | text of the note, version 1, unchanged |
-| `evidence/` | time stamps and seals of June 2026 |
-| [Zenodo version 2](https://doi.org/10.5281/zenodo.23201801) | correction, original outputs, rebuilt supplement, PDF |
+| `paper.pdf`, `latex-source.tar.gz` | the paper and its source |
+| `supplement/` | lists, result tables, a table of decisions, programs that recompute every count: `python3 programs/recount.py`, then `python3 programs/recount_rebuilt.py` |
+| [Zenodo record](https://doi.org/10.5281/zenodo.25834710) | the same, and the complete list of formulas as a separate file |
 
 ## How to cite
 
 ```bibtex
 @misc{dvorak2026koide,
   author    = {Dvořák, Oldřich},
-  title     = {Koide-Q as a Bounded-Grammar Attractor Under 1024-Sham Null Panels (version 2)},
+  title     = {The Koide ratio in a bounded search of simple formulas: a test with 1,024 random comparison values},
+  note      = {Version 3, December 2026},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.23201801},
-  url       = {https://doi.org/10.5281/zenodo.23201801}
+  doi       = {10.5281/zenodo.25834710},
+  url       = {https://doi.org/10.5281/zenodo.25834710}
 }
 ```
 
-Not peer-reviewed. The June 2026 notes were prepared with AI tools under the author's direction; he is responsible for their claims and limits. Text: [CC BY 4.0](LICENSE); code: Apache-2.0. Contact: research@oldrich.me · [all papers](https://research.oldrich.me/papers/)
+Large language models were used in the work and in drafting the text; the author directed it and is responsible for it (statement in the text). Text, tables and programs: [CC BY 4.0](LICENSE). Contact: research@oldrich.me · [all papers](https://research.oldrich.me/papers/)
